@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  satimo-backend:
+    build: .
+    ports:
+      - "15000:5000"
+    volumes:
+      - ./src:/app
+    environment:
+      - FLASK_ENV=production
